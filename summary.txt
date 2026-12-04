@@ -1,0 +1,11 @@
+Applications: 307511   |   Repayment difficulty: 8.07%
+Training rows: 230632   |   Held-out test rows: 76879
+Held-out ROC AUC: 0.7232   |   Majority-class accuracy: 91.93%
+
+Method: stratified 75:25 split, seed 4301, logistic regression.
+Missing numeric values were filled with medians from training data only.
+Missing model inputs before imputation:
+target 0  |  revolving 0  |  log_income 0  |  log_credit 0  |  log_annuity 12  |  age_years 0  |  external_score_2 660  |  external_score_3 60965
+
+Thresholds 0.50 and 0.10 illustrate the precision-recall trade-off.
+These are academic results. Production use would require further validation.
